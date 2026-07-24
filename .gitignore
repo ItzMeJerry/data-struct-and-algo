@@ -1,0 +1,14 @@
+*.zip
+__MACOSX/
+.DS_Store
+build/
+build-*/
+*.pro.user
+debug/
+release/
+*.o
+*.obj
+moc_*
+ui_*
+qrc_*
+Makefile*

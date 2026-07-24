@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-98d3e95c9f4e0d936f34.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Problem3_1",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Problem3_1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Problem3_1-Debug-7cdfcf2ce73afb2002b0.json",
+					"name" : "Problem3_1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Problem3_1_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Problem3_1_autogen-Debug-55ed2e259ad9a3647031.json",
+					"name" : "Problem3_1_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Problem3_1_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Problem3_1_autogen_timestamp_deps-Debug-33294a8157e6b12b5888.json",
+					"name" : "Problem3_1_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/jerrylan/Desktop/Current Semester/Algorithms/Final Demo/Problem3_1/cmake-build-debug",
+		"source" : "/Users/jerrylan/Desktop/Current Semester/Algorithms/Final Demo/Problem3_1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
